@@ -1,0 +1,7 @@
+# tools of the hf-repro-helper skill, version 0.8.6, as install_tools.sh wrote them: sha256, file
+d5e9efa51ed258ddccb9d9bb39739c338bd248d9a23c5efb90d3aa0a04fe6afb  check_launchers.py
+94019579ac567f8dbb7d6caa04412d4ec15c67f58be50d402ed8cbdaa55cc30e  check_trace.py
+6f2e364a0fc9b4b5914b9cf63e2574486ecdb6d98f0b9590c13f17e612fec407  export_trace.py
+50d2f5ace40a3b527c085269e1f4a1ae6848daaa902d013203d64212f1692218  final_checks.py
+e385813794eed307a306a6a91acb42788492ef5d51c3b2e9c126ea22becac4a8  make_handin.py
+40817c6b0d03984579c275e5e750dd7378e421c780f907a3410416f0d25beec9  next_after_close.txt

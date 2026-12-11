@@ -1,0 +1,2 @@
+label: assigned
+NEXT: the hand-in, in this order: python3 tools/export_trace.py (again after your last job); git add <your files> trace decisions.md && git commit -m "<what>"; python3 tools/make_handin.py; python3 tools/final_checks.py. None of them publishes (submission.md).

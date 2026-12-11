@@ -1,0 +1,93 @@
+{
+  "claim_id": "2605.27946/table-4",
+  "paper": "Is Backpropagation Optimal? When Synthetic Gradients Improve Sample Efficiency",
+  "arxiv_id": "2605.27946v2",
+  "upstream_commit": "fb5c6e6dd6909bb61529f6e5f830e03a9f16f91c",
+  "verdict": "falsified",
+  "reported_sgprop_reward_step1000": 0.602,
+  "reported_backprop_reward_step1000": 0.521,
+  "measured_sgprop_3e5_10s_reward_step1000": 0.532174,
+  "measured_backprop_10s_reward_step1000": 0.568546,
+  "zero_sg_mse_reduction_ratio_10s": 79.45,
+  "entrypoint": "bash run.sh",
+  "hardware": "1x NVIDIA L4 (Lor Compute GPU VM, PyTorch 2.15.0+cu132), 70 runs total ($1.65)",
+  "runtime_min": 91.1,
+  "scores": [
+    "eval_reward",
+    "mse_x1e3"
+  ],
+  "arms": [
+    {
+      "arm": "backprop_10s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.568546,
+      "eval_reward_sem": 0.016624,
+      "mse_x1e3": 344.6414,
+      "mse_x1e3_sem": 24.6009,
+      "paper_eval_reward": 0.521,
+      "paper_mse_x1e3": 380.0,
+      "n_seeds": 10,
+      "step": 1000
+    },
+    {
+      "arm": "zero_sg_10s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.583602,
+      "eval_reward_sem": 0.014365,
+      "mse_x1e3": 4.3381,
+      "mse_x1e3_sem": 0.2002,
+      "paper_eval_reward": null,
+      "paper_mse_x1e3": null,
+      "n_seeds": 10,
+      "step": 1000
+    },
+    {
+      "arm": "sg_same_1e-5_10s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.490678,
+      "eval_reward_sem": 0.028291,
+      "mse_x1e3": 7.5598,
+      "mse_x1e3_sem": 0.4692,
+      "paper_eval_reward": 0.602,
+      "paper_mse_x1e3": 21.0,
+      "n_seeds": 10,
+      "step": 1000
+    },
+    {
+      "arm": "sg_same_3e-5_10s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.532174,
+      "eval_reward_sem": 0.023139,
+      "mse_x1e3": 17.1266,
+      "mse_x1e3_sem": 0.732,
+      "paper_eval_reward": 0.602,
+      "paper_mse_x1e3": 21.0,
+      "n_seeds": 10,
+      "step": 1000
+    },
+    {
+      "arm": "sg_fresh5_3s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.815269,
+      "eval_reward_sem": 0.004641,
+      "mse_x1e3": 5.6188,
+      "mse_x1e3_sem": 0.0721,
+      "paper_eval_reward": 0.8,
+      "paper_mse_x1e3": 6.31,
+      "n_seeds": 3,
+      "step": 1000
+    },
+    {
+      "arm": "sg_fresh10_3s",
+      "group": "table4_mnist_bandit",
+      "eval_reward": 0.838062,
+      "eval_reward_sem": 0.008302,
+      "mse_x1e3": 5.4236,
+      "mse_x1e3_sem": 0.4645,
+      "paper_eval_reward": 0.822,
+      "paper_mse_x1e3": 5.37,
+      "n_seeds": 3,
+      "step": 1000
+    }
+  ]
+}

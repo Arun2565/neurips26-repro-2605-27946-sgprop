@@ -1,0 +1,12 @@
+{
+  "imageDigest": "docker.io/pytorch/pytorch@sha256:c8268a92a69bd500f8be0e665b2630ee006dadaf7bfbc24249141b15ff622755",
+  "command": [
+    "bash",
+    "-c",
+    "set -euo pipefail; export WORK=${WORK:-/work}; mkdir -p \"$WORK\"; python3 -c \"$BUNDLE_UNPACK_PY\" \"$WORK/code\"; exec bash \"$WORK/code/job.sh\""
+  ],
+  "env": [
+    { "name": "PYTHONUNBUFFERED", "value": "1" },
+    { "name": "STEPS", "value": "200" }
+  ]
+}

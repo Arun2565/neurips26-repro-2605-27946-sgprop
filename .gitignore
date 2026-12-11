@@ -1,0 +1,11 @@
+.venv/
+paper/
+upstream/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+.budget
+.spending-policy.json
+*.log.tmp
+.lor-session-id

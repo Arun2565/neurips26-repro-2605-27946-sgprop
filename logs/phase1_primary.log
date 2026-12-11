@@ -1,0 +1,7 @@
+=== Running Table 4 Primary (backprop + sg_same 5 LRs x 3 seeds + zero_sg control) ===
+[1/21] OK       backprop/s0                    56.1s (elapsed   56.1s)
+[2/21] OK       sg_same/s0/lr_1e-5            295.9s (elapsed  296.0s)
+[3/21] OK       sg_same/s0/lr_3e-5            317.6s (elapsed  373.8s)
+[4/21] OK       sg_same/s0/lr_1e-4            322.0s (elapsed  617.9s)
+[5/21] OK       sg_same/s0/lr_3e-4            322.4s (elapsed  696.1s)
+[6/21] OK       backprop/s1                    70.6s (elapsed  766.8s)

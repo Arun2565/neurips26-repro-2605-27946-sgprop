@@ -1,0 +1,4 @@
+# tools of the paper-reproduction skill, version 0.1.11, as install_tools.sh wrote them: sha256, file
+bf59b4272fed93dca6dc9714ec185b21300bbf5664b72cfd3e6029cd1d49dde6  check_coverage.py
+5a29ef282b413c9bc836e60999caba4f23ca75d601b3b59aaa05ba9b8dbbf54b  install_check.py
+fddd9b0861f74720e0736a75869feec80511272cef9bc50ec1f6f5bec754c78b  results_gate.py

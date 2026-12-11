@@ -1,0 +1,7 @@
+{
+  "marker": "RESULT",
+  "expect": { "run": ["seed0", "seed1", "seed2", "seed3"] },
+  "outputs": ["test_loss"],
+  "stages": ["load", "train", "score"],
+  "stage_per": "run"
+}
